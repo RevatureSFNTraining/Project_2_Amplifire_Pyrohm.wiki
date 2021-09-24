@@ -1,26 +1,26 @@
 # 9/24/21
 ## Notes
-    William  
+    William copied alchemy's org to my own fresh org and studied for the admin exam.  
 
-    Matthew 
+    Matthew studied for Admin Cert.
 
-    John  
+    John finished up some trailheads and studied for adm. 
 
-    Zabian 
+    Zabian studied for the adm exam
 
-    Julius  
+    Julius researched lightning aura component tutorials
 
     Veselin studied for adm cert, took an exam
 
 ## To-Do
-    William 
+    William study more, take another practice exam, work on p1 and start studying for next week
 
-    Matthew 
+    Matthew study for Admin Cert.
 
-    John 
+    John take practice exam.
 
-    Zabian  
+    Zabian  take the practice exam
 
-    Julius 
+    Julius successfully push alchemy p1 to a personal org
 
     Veselin goes on trailhead to get familiar with the new material
